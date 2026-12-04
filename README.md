@@ -9,10 +9,10 @@
 
 | Pack | Version | Summary | Keys (env names) | Checks |
 |---|---|---|---|---|
-| [block-leaderboard-cheating](block-leaderboard-cheating/) | 1.0.0 | Reject forged, replayed, out-of-range and burst score submissions and flag statistical outliers for review | LB_HMAC_SECRET | L1 executed · 1/1 via stdlib-sqlite · reliability 1/1 |
-| [rank-agents-by-verified-outcomes](rank-agents-by-verified-outcomes/) | 1.0.0 | Rank agents/models/routes by verified outcome checks (Wilson lower bound), then by cost per run | - | L1 executed · 2/2 via jsonl · reliability 1/1 |
-| [rank-sales-reps-from-crm](rank-sales-reps-from-crm/) | 1.0.0 | Rank sales reps by closed-won amount per month with win rate, straight from a CRM deals export | - | L1 executed · 1/1 via csv · reliability 1/1 |
-| [run-a-score-leaderboard-with-seasons](run-a-score-leaderboard-with-seasons/) | 1.0.0 | Run a leaderboard: ingest signed scores, rank them (competition or dense ranking), reset per season and export CSV | LB_HMAC_SECRET | L1 executed · 2/2 via stdlib-sqlite · reliability 1/1 |
+| [block-leaderboard-cheating](block-leaderboard-cheating/) | 1.0.0 | Reject forged, replayed, out-of-range and burst score submissions and flag statistical outliers for review | LB_HMAC_SECRET | L2 test-verified · 1/1 via stdlib-sqlite · reliability 7/7 |
+| [rank-agents-by-verified-outcomes](rank-agents-by-verified-outcomes/) | 1.0.0 | Rank agents/models/routes by verified outcome checks (Wilson lower bound), then by cost per run | - | L2 test-verified · 2/2 via jsonl · reliability 7/7 |
+| [rank-sales-reps-from-crm](rank-sales-reps-from-crm/) | 1.0.0 | Rank sales reps by closed-won amount per month with win rate, straight from a CRM deals export | - | L2 test-verified · 1/1 via csv · reliability 7/7 |
+| [run-a-score-leaderboard-with-seasons](run-a-score-leaderboard-with-seasons/) | 1.0.0 | Run a leaderboard: ingest signed scores, rank them (competition or dense ranking), reset per season and export CSV | LB_HMAC_SECRET | L2 test-verified · 2/2 via stdlib-sqlite · reliability 7/7 |
 
 Keys this space uses (names only; values stay in each user's vault): LB_HMAC_SECRET
 

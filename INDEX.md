@@ -15,7 +15,7 @@ Goal: Cheated scores never reach the board; suspicious ones are flagged for a hu
 - keys: LB_HMAC_SECRET
 - tools: python3
 - tested with: claude-opus-4
-- checks: L1 executed · 1/1 via stdlib-sqlite · reliability 1/1
+- checks: L2 test-verified · 1/1 via stdlib-sqlite · reliability 7/7
 
 ### rank-agents-by-verified-outcomes 1.0.0
 
@@ -27,7 +27,7 @@ Goal: We know which agent/model/route actually completes outcomes reliably and c
 - keys: none
 - tools: python3
 - tested with: claude-opus-4
-- checks: L1 executed · 2/2 via jsonl · reliability 1/1
+- checks: L2 test-verified · 2/2 via jsonl · reliability 7/7
 
 ### rank-sales-reps-from-crm 1.0.0
 
@@ -39,7 +39,7 @@ Goal: The team sees who closed the most this month, with win rate, from the CRM'
 - keys: none
 - tools: python3
 - tested with: claude-opus-4
-- checks: L1 executed · 1/1 via csv · reliability 1/1
+- checks: L2 test-verified · 1/1 via csv · reliability 7/7
 
 ### run-a-score-leaderboard-with-seasons 1.0.0
 
@@ -51,5 +51,5 @@ Goal: Players see a correct ranked board per season, ties handled (1,2,2,4), and
 - keys: LB_HMAC_SECRET
 - tools: python3
 - tested with: claude-opus-4
-- checks: L1 executed · 2/2 via stdlib-sqlite · reliability 1/1
+- checks: L2 test-verified · 2/2 via stdlib-sqlite · reliability 7/7
 <!-- lp:generated:end -->

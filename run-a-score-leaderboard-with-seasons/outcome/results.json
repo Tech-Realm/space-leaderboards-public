@@ -3,7 +3,7 @@
     "at": "2026-12-04",
     "cost": {
       "api_usd": null,
-      "compute_secs_avg": 0.27
+      "compute_secs_avg": 0.87
     },
     "env": "darwin-a8f040c2",
     "failed": [],
@@ -16,18 +16,72 @@
         "route": "stdlib-sqlite",
         "run": "r_5d77b87831",
         "secs": 0.27
+      },
+      {
+        "at": "2026-12-04T17:59:43",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "stdlib-sqlite",
+        "run": "r_8484d89025",
+        "secs": 0.67
+      },
+      {
+        "at": "2026-12-04T17:59:44",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "stdlib-sqlite",
+        "run": "r_9a09f4f44a",
+        "secs": 0.66
+      },
+      {
+        "at": "2026-12-04T17:59:44",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "stdlib-sqlite",
+        "run": "r_d25aeb96d0",
+        "secs": 0.59
+      },
+      {
+        "at": "2026-12-04T18:12:21",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "stdlib-sqlite",
+        "run": "r_9e5ca911da",
+        "secs": 0.81
+      },
+      {
+        "at": "2026-12-04T18:12:22",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "stdlib-sqlite",
+        "run": "r_b333c66953",
+        "secs": 1.09
+      },
+      {
+        "at": "2026-12-04T18:12:24",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "stdlib-sqlite",
+        "run": "r_b9380a5c8a",
+        "secs": 2.01
       }
     ],
     "inputs": "default",
     "ok": true,
     "passed": 2,
     "reliability": {
-      "ok": 1,
-      "total": 1
+      "ok": 7,
+      "total": 7
     },
     "route": "stdlib-sqlite",
-    "run": "r_5d77b87831",
-    "secs": 0.27,
+    "run": "r_b9380a5c8a",
+    "secs": 2.01,
     "total": 2
   }
 }
