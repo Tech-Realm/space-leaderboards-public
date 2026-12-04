@@ -1,0 +1,5 @@
+# Run with the pack folder as the working directory (lp pack check does this).
+checks:
+  - name: anti-cheat-selftest
+    run: "mkdir -p outcome/out && python3 code/leaderboard.py --db outcome/out/ac.db selftest"
+    expect_regex: "rejected: bad-signature,out-of-range,rate-limit,replay"

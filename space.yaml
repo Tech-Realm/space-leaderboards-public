@@ -1,0 +1,9 @@
+id: leaderboards-public
+title: "Leaderboards (games, sales, agents, contributors) (public packs)"
+category: enterprise
+category_title: "Enterprise & templates"
+visibility: public-approved
+owner: waleed
+description: "Public packs from the leaderboards space: 4 complete public packs."
+license: MIT
+env: [LB_HMAC_SECRET]

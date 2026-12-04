@@ -1,0 +1,33 @@
+{
+  "1.0.0": {
+    "at": "2026-12-04",
+    "cost": {
+      "api_usd": null,
+      "compute_secs_avg": 0.17
+    },
+    "env": "darwin-a8f040c2",
+    "failed": [],
+    "history": [
+      {
+        "at": "2026-12-04T00:26:50",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "stdlib-sqlite",
+        "run": "r_40a7c6b1b2",
+        "secs": 0.17
+      }
+    ],
+    "inputs": "default",
+    "ok": true,
+    "passed": 1,
+    "reliability": {
+      "ok": 1,
+      "total": 1
+    },
+    "route": "stdlib-sqlite",
+    "run": "r_40a7c6b1b2",
+    "secs": 0.17,
+    "total": 1
+  }
+}
