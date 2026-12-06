@@ -1,0 +1,5 @@
+refs:
+  - {url: "https://valkey.io/commands/zadd/", rights: "public docs, referenced"}
+  - {url: "https://en.wikipedia.org/wiki/Ranking#Standard_competition_ranking_(%221224%22_ranking)", rights: "public docs, referenced"}
+  - {url: "https://github.com/valkey-io/valkey", rights: "upstream BSD-3-Clause, referenced not copied"}
+  - {url: "https://github.com/redis/redis", rights: "upstream NOASSERTION, referenced not copied"}

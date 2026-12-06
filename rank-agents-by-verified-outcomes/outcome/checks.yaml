@@ -1,0 +1,8 @@
+# Run with the pack folder as the working directory (lp pack check does this).
+checks:
+  - name: wilson-ranking
+    run: "python3 code/agent_board.py outcome/fixtures/runs.jsonl"
+    expect_regex: "^1,steady,19,20"
+  - name: one-lucky-run-does-not-win
+    run: "python3 code/agent_board.py outcome/fixtures/runs.jsonl | tail -1"
+    expect_regex: "lucky-one"

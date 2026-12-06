@@ -1,0 +1,38 @@
+name: run-a-score-leaderboard-with-seasons
+version: 1.0.0
+category: enterprise
+summary: "Run a leaderboard: ingest signed scores, rank them (competition or dense ranking), reset per season and export CSV"
+needs: {env: [LB_HMAC_SECRET], tools: [python3]}
+tested_with: [claude-opus-4]
+license: MIT
+rights: "Our own glue/config/code (TechRealm), MIT; upstream projects are referenced by URL under their own licences; fixtures are synthetic"
+status: tested
+public_candidate: true
+level: L2
+verification: L2
+outcome_id: run-leaderboard
+outcome: "Players see a correct ranked board per season, ties handled (1,2,2,4), and the board exports to CSV."
+inputs: "see spec/SPEC.md Steps; synthetic examples in outcome/fixtures"
+tools: "python3"
+compute: own
+domain_knowledge: "spec/SPEC.md + spec/source.md"
+verification_checks: "engine-selftest; ranking-with-ties"
+evidence: "outcome/results.json (run r_5d77b87831, route stdlib-sqlite, 2026-12-04; 2 checks passed)"
+reliability: "1/1"
+cost: "measured: ~0.27s local compute per run, API $0 (free route stdlib-sqlite)"
+compatibility: "macOS 15 (author machine), Python 3.9+ stdlib; Linux expected to work, untested"
+upstream:
+  - {repo: "https://github.com/valkey-io/valkey", license: "BSD-3-Clause", version: "9.2.1"}
+  - {repo: "https://github.com/redis/redis", license: "NOASSERTION", version: "8.12.0", license_detail: "Redis 8+: RSALv2 / SSPLv1 / AGPLv3 (choice); <=7.2 BSD-3", license_flag: "source-available-or-copyleft-network"}
+routes:
+  - id: stdlib-sqlite
+    cost: local
+    run: "python3 code/leaderboard.py --db board.db top --board main"
+    needs: {tools: [python3], env: []}
+  - id: valkey-sorted-sets
+    cost: local
+    needs: {tools: [valkey-server], env: []}
+    note: "ZADD board:season score player; ZREVRANGE ... WITHSCORES"
+paid_required: false
+own_route: stdlib-sqlite
+authored_by: agent:content
